@@ -5,6 +5,22 @@
 Good Things is a minimalist journaling app inspired by positive psychology. It encourages users to record positive moments, reflect on why they happened, and gradually develop a habit of noticing the good in everyday life.
 
 This repository contains an early web prototype of Good Things, which was later developed into an iOS app.
+## iOS App Preview | 正式版界面
+
+The following screenshots show the later iOS version, rather than the early web prototype contained in this repository.
+
+以下为后续正式上架的 iOS App 界面，并非当前仓库中的早期网页原型。
+
+<p align="center">
+  <img src="screenshots/ios-today .png" width="30%" alt="Today" />
+  <img src="screenshots/ios-timeline.png" width="30%" alt="Timeline" />
+  <img src="screenshots/ios-report.png" width="30%" alt="Report" />
+</p>
+
+<p align="center">
+  Daily Reflection · Calendar Timeline · Monthly Report
+</p>
+
 
 ## 01 · Background | 项目背景
 
